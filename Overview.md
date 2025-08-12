@@ -1,6 +1,3 @@
-# Welcome to the Scheduler System Wiki
-
-This wiki provides in-depth documentation for the Scheduler System, a distributed backend application designed for managing and executing scheduled tasks.
 
 ## Project Overview
 
