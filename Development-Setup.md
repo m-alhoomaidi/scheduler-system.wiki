@@ -96,3 +96,21 @@ yarn start:dev
 ```
 
 This approach is more complex and requires careful management of environment variables and database connections to ensure the two services can communicate with each other.
+
+---
+
+## Running Tests
+
+### scheduler-api
+
+```sh
+cd apps/scheduler-api
+yarn test
+```
+
+### scheduler-engine
+
+```sh
+cd apps/scheduler-engine
+./gradlew clean test
+```
