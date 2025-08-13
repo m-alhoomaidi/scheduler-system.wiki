@@ -4,6 +4,6 @@ This wiki provides in-depth documentation for the Scheduler System, a distribute
 
 *   [[Overview]]
 *   [[Architecture-Overview|Architecture Overview]]
-*   [[core-overview|Core System Overview]]
+*   [[Core-Overview|Core Functionalities]]
 *   [[Observability]]
 *   [[Development Setup]]
