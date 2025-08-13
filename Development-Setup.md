@@ -36,7 +36,7 @@ The easiest and most reliable way to run the entire system is by using Docker Co
     docker-compose up --build
     ```
     This will:
-    -   Build the Docker images for both `scheduler-api` and `scheduler-engine`.
+    -   Build the Docker images for both `scheduler-api` and `scheduler-engine` and the observability stack.
     -   Start containers for both services.
     -   Start containers for PostgreSQL, MongoDB, and Redis with the necessary configuration.
 
