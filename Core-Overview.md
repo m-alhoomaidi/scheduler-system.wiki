@@ -18,5 +18,5 @@ This system is a production-ready, distributed task scheduler composed of two se
  - **Persistence**: PostgreSQL for tasks, MongoDB for API logs. See [[functionalities/persistence|Persistence]].
  - **API Documentation**: Swagger/OpenAPI for REST. See [[functionalities/api-documentation|API Documentation]].
  - **Deployment & Configuration**: Docker, Compose, health checks. See [[functionalities/deployment|Deployment & Configuration]].
- - **Validation & Security**: Input validation and guardrails in the engine and API. See [[functionalities/validation-and-security|Validation & Security]].
+ - **Validation & Security**: Input validation and guardrails in the engine and API. See [[functionalities/validation-and-security|Validation And Security]].
 
