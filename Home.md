@@ -3,7 +3,7 @@ This wiki provides in-depth documentation for the Scheduler System, a distribute
 ## Pages
 
 *   [[Overview]]
-*   [[Development-Setup|Development Setup]]
-*   [[Architecture-Overview|Architecture Overview]]
+*   [[Development Setup|Development Setup]]
+*   [[Architecture Overview|Architecture Overview]]
 *   [[Core Functionalities|Core Overview]]
 *   [[Observability]]
