@@ -17,6 +17,6 @@ This system is a production-ready, distributed task scheduler composed of two se
  - **Observability**: Tracing, metrics, and centralized logs (OTEL, Jaeger, Prometheus, Grafana, Loki/Promtail). See [[functionalities/observability|Observability]].
  - **Persistence**: PostgreSQL for tasks, MongoDB for API logs. See [[functionalities/persistence|Persistence]].
  - **API Documentation**: Swagger/OpenAPI for REST. See [[functionalities/api-documentation|API Documentation]].
- - **Deployment & Configuration**: Docker, Compose, health checks. See [[functionalities/deployment|Deployment & Configuration]].
+ - **Deployment & Configuration**: Docker, Compose, health checks. See [[functionalities/deployment|Deployment ]].
  - **Validation & Security**: Input validation and guardrails in the engine and API. See [[functionalities/validation-and-security|Validation And Security]].
 
